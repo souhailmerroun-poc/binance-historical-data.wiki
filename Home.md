@@ -1,6 +1,7 @@
 ## Development
 
 - `./vendor/bin/sail up`
+- `./vendor/bin/sail artisan migrate:fresh`
 - `./vendor/bin/sail artisan binance:import`
 
 ## Usage
