@@ -1,3 +1,10 @@
+## Development
+
+`./vendor/bin/sail up`
+`./vendor/bin/sail artisan binance:import`
+
+## Usage
+
 - The [app/Console/Commands/BinanceImport.php](https://github.com/souhailmerroun-poc/binance-historical-data/blob/f561c4c5d5d59757401afcd7488f7ed6ea972780/app/Console/Commands/BinanceImport.php#L40-L71) 
 
 - that you can execute with `./vendor/bin/sail artisan binance:import` 
