@@ -1,7 +1,7 @@
 ## Development
 
-`./vendor/bin/sail up`
-`./vendor/bin/sail artisan binance:import`
+- `./vendor/bin/sail up`
+- `./vendor/bin/sail artisan binance:import`
 
 ## Usage
 
